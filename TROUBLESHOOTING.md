@@ -32,3 +32,58 @@ Get-AppxPackage -AllUsers -Name Microsoft.198377053870B |
 ~~~
 
 Keep account IDs private. Confirm the update in Xbox and test launch separately.
+
+---
+
+## Supporting diagnostic evidence
+
+The following screenshots were captured during troubleshooting
+on the affected computer. Personal information has been redacted.
+
+### 1. Failed update — Process Monitor
+
+![Failed update](screenshots/01-failed-update.png)
+
+Three USER MAPPED FILE events were observed during the failed
+deployment operation involving the affected package resource
+directory.
+
+The responsible deployment service was identified as AppXSvc
+using its process ID.
+
+### 2. Resource mapping — Process Explorer
+
+![Resource mapping](screenshots/02-resource-mapping.png)
+
+Process Explorer identified two Windows shell processes mapping
+the corresponding package resource file.
+
+- SearchHost.exe
+- StartMenuExperienceHost.exe
+
+Both processes were observed restarting after manual termination.
+
+### 3. Successful update — Process Monitor
+
+![Successful update](screenshots/03-successful-update.png)
+
+The update completed while the temporary PowerShell workaround
+was running.
+
+The previously observed USER MAPPED FILE failures were absent
+from the visible capture results.
+
+Other sharing violations remained present during the successful
+installation.
+
+### Interpretation
+
+The observations support a potential resource mapping conflict
+during AppX deployment.
+
+Because both Windows processes were terminated simultaneously,
+the individual contribution of each process remains unknown.
+
+These findings represent one computer and one successful
+workaround attempt. Independent reproduction and technical
+review are encouraged.
