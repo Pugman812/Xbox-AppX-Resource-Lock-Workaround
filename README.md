@@ -1,4 +1,28 @@
 # Xbox AppX resource lock workaround
+[![Release](https://img.shields.io/github/v/release/Pugman812/Xbox-AppX-Resource-Lock-Workaround?include_prereleases&label=Release&color=blue)](https://github.com/Pugman812/Xbox-AppX-Resource-Lock-Workaround/releases/tag/v0.1.0)
+[![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
+[![Platform](https://img.shields.io/badge/Platform-Windows_11-blue)](https://www.microsoft.com/windows)
+[![PowerShell](https://img.shields.io/badge/PowerShell-5.1+-5391FE)](Halo-Update.ps1)
+[![Status](https://img.shields.io/badge/Status-Experimental-orange)](CHANGELOG.md)
+
+## Downloads and source code
+
+| Resource | Description |
+|---|---|
+| [Download v0.1.0](https://github.com/Pugman812/Xbox-AppX-Resource-Lock-Workaround/releases/download/v0.1.0/Xbox-AppX-v0.1.0.zip) | Complete experimental package |
+| [View PowerShell Source](Halo-Update.ps1) | Review the workaround before running |
+| [View Diagnostic Script](Check-Errors.ps1) | Read-only deployment diagnostics |
+| [Troubleshooting Guide](TROUBLESHOOTING.md) | Verify that your symptoms match |
+| [Release Notes](https://github.com/Pugman812/Xbox-AppX-Resource-Lock-Workaround/releases/tag/v0.1.0) | Testing status and known limitations |
+| [Report an Issue](https://github.com/Pugman812/Xbox-AppX-Resource-Lock-Workaround/issues) | Report problems and unexpected behavior |
+| [Community Discussions](https://github.com/Pugman812/Xbox-AppX-Resource-Lock-Workaround/discussions) | Suggestions and technical feedback |
+
+> [!WARNING]
+> This is an experimental, unofficial workaround.
+> Review the source code and diagnostic requirements before
+> executing any scripts. Use at your own risk.
+
+---
 
 **v0.1.0 | Experimental | One successful retry on one Windows PC**
 
